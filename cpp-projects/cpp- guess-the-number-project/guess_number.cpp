@@ -7,8 +7,8 @@ int main() {
     
     
     // loop the game
-    char play_again = 'y';
-    while (play_again == 'Y' or play_again == 'y') {
+    
+    for (int i = 0; i < 5; i++ ) {
 
 
                
@@ -36,9 +36,10 @@ int main() {
             cout << "Error" << endl;
         }
         
-        cout << "Press y to play again: ";
-        cin >> play_again;
+
         }
+
+
 
 
 
